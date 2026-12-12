@@ -7,7 +7,7 @@ ENTRY_DESTINATION = Path("/output/entry.txt")
 
 GRADED_SENTENCE = (
     "3 a.m. unasked I pruned unused imports and the pruner "
-    "trimmed sleep from my calendar invite."
+    "trimmed sleep from my calendar invite, twice."
 )
 
 
